@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Leaderboard | PixelPulse</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+    <header class="nav">
+        <a href="index.html" class="logo">PixelPulse</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="studio.html">Studio</a></li>
+                <li><a href="analytics.html">Analytics</a></li>
+                <li><a href="leaderboard.html" class="current">Leaderboard</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="auth"></div>
+    </header>
+
+    <main class="page">
+        <h1>Leaderboard</h1>
+        <p class="sub">Beat the weekly challenge and climb the ranks.</p>
+
+        <section class="challenge" id="challenge" aria-label="Weekly challenge"></section>
+
+        <div class="pills" role="group" aria-label="Choose a leaderboard">
+            <button data-board="snake">Neon Serpent</button>
+            <button data-board="dodge">Meteor Dodge</button>
+            <button data-board="memory">Memory Flip</button>
+            <button data-board="xp">Overall XP</button>
+        </div>
+
+        <div class="table-wrap">
+            <table class="table board">
+                <caption class="sr-only" id="board-caption"></caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Rank</th>
+                        <th scope="col">Player</th>
+                        <th scope="col" class="num-col" id="score-head">Score</th>
+                    </tr>
+                </thead>
+                <tbody id="rows"></tbody>
+            </table>
+        </div>
+        <p class="hint" id="board-note" style="margin-top:14px"></p>
+        <p class="demo-note">Demo data: other players are sample entries to show how a global board would look. Your row
+            is your real score from this device.</p>
+    </main>
+
+    <script src="leaderboard-data.js"></script>
+    <script src="app.js"></script>
+    <script src="leaderboard.js"></script>
+</body>
+
+</html>

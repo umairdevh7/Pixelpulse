@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Arcade | PixelPulse</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="play.css">
+</head>
+
+<body>
+    <header class="nav">
+        <a href="index.html" class="logo">PixelPulse</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="games.html" class="current">Games</a></li>
+                <li><a href="studio.html">Studio</a></li>
+                <li><a href="analytics.html">Analytics</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="auth">
+            <a class="btn" href="#">Login</a>
+            <a class="btn primary" href="#">Sign Up</a>
+        </div>
+    </header>
+
+    <main class="arcade">
+        <a class="back" href="games.html">← Back to games</a>
+        <h1>PixelPulse Arcade</h1>
+
+        <div class="tabs" role="group" aria-label="Choose a game">
+            <button data-game="snake">Neon Serpent</button>
+            <button data-game="dodge">Meteor Dodge</button>
+            <button data-game="memory">Memory Flip</button>
+        </div>
+
+        <div class="hud">
+            <div><span id="label">Score</span><b id="score">0</b></div>
+            <div><span>Best</span><b id="best">-</b></div>
+        </div>
+
+        <div class="stage-wrap">
+            <div id="stage" class="stage"></div>
+            <div id="over" class="over" hidden>
+                <p id="over-text"></p>
+                <button id="again" class="btn primary">Play again</button>
+            </div>
+        </div>
+
+        <p id="help" class="help"></p>
+    </main>
+
+    <script src="play.js"></script>
+</body>
+
+</html>

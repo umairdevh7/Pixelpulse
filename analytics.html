@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Analytics | PixelPulse</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+    <header class="nav">
+        <a href="index.html" class="logo">PixelPulse</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="studio.html">Studio</a></li>
+                <li><a href="analytics.html" class="current">Analytics</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="auth"></div>
+    </header>
+
+    <main class="page">
+        <h1>Your Analytics</h1>
+        <p class="sub">Track your progress, see where your XP comes from, and compare with the community.</p>
+
+        <div id="empty-note" class="demo-note" hidden>No activity yet. <a href="play.html"
+                style="color:var(--accent2)">Play a game</a> or <a href="games.html"
+                style="color:var(--accent2)">wishlist one</a> and come back.</div>
+
+        <section class="tiles" id="tiles" aria-label="Summary"></section>
+
+        <div class="chart-grid">
+            <section class="chart-card">
+                <h2>Where your XP came from</h2>
+                <div id="chart-xp" class="hbars"></div>
+            </section>
+            <section class="chart-card">
+                <h2>Rounds played per game</h2>
+                <div id="chart-plays" class="hbars"></div>
+            </section>
+            <section class="chart-card">
+                <h2>Your rank on each board</h2>
+                <div id="ranks" class="ranks"></div>
+            </section>
+            <section class="chart-card">
+                <h2>Most wishlisted launches <small class="hint">sample data + your picks</small></h2>
+                <div id="chart-wish" class="hbars"></div>
+            </section>
+        </div>
+    </main>
+
+    <script src="games-data.js"></script>
+    <script src="leaderboard-data.js"></script>
+    <script src="app.js"></script>
+    <script src="analytics.js"></script>
+</body>
+
+</html>

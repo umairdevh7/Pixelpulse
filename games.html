@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Games | PixelPulse</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="games.css">
+</head>
+
+<body>
+    <header class="nav">
+        <a href="index.html" class="logo">PixelPulse</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="games.html" class="current">Games</a></li>
+                <li><a href="studio.html">Studio</a></li>
+                <li><a href="analytics.html">Analytics</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="auth">
+            <a class="btn" href="#">Login</a>
+            <a class="btn primary" href="#">Sign Up</a>
+        </div>
+    </header>
+
+    <main class="page">
+        <section id="featured" class="featured" hidden></section>
+
+        <h1>Games</h1>
+        <p class="sub">Play now, or wishlist what is coming next.</p>
+
+        <div class="filters">
+            <input id="search" type="search" placeholder="Search games..." aria-label="Search games">
+            <select id="genre" aria-label="Filter by genre">
+                <option value="all">All genres</option>
+            </select>
+            <select id="sort" aria-label="Sort games">
+                <option value="default">Featured order</option>
+                <option value="az">A to Z</option>
+            </select>
+            <span id="stats" class="stats" aria-live="polite"></span>
+        </div>
+
+        <section id="play-section">
+            <div class="section-head">
+                <h2>▶ Play now</h2>
+                <p>Three original mini-games you can play right here, plus trending games that are already out.</p>
+            </div>
+            <div id="play-grid" class="grid"></div>
+        </section>
+
+        <section id="soon-section">
+            <div class="section-head">
+                <h2>⏳ Coming soon</h2>
+                <p>Big launches to watch. Wishlist a game to track it.</p>
+            </div>
+            <div id="soon-grid" class="grid"></div>
+        </section>
+
+        <p id="empty" class="empty" hidden>No games match your search. Try another word or genre.</p>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="games-data.js"></script>
+    <script src="games.js"></script>
+</body>
+
+</html>

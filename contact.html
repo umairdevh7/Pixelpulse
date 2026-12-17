@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | PixelPulse</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+    <header class="nav">
+        <a href="index.html" class="logo">PixelPulse</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="studio.html">Studio</a></li>
+                <li><a href="analytics.html">Analytics</a></li>
+                <li><a href="leaderboard.html">Leaderboard</a></li>
+                <li><a href="contact.html" class="current">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="auth"></div>
+    </header>
+
+    <main class="page">
+        <h1>Contact and feedback</h1>
+        <p class="sub">Questions, ideas, or something confusing? Tell us. Sending feedback earns +5 XP.</p>
+
+        <div class="two-col">
+            <section class="panel">
+                <form id="contact" novalidate>
+                    <div class="field">
+                        <label for="c-name">Name</label>
+                        <input type="text" id="c-name" autocomplete="name">
+                        <small class="err" id="e-c-name" role="alert"></small>
+                    </div>
+                    <div class="field">
+                        <label for="c-email">Email</label>
+                        <input type="email" id="c-email" autocomplete="email">
+                        <small class="err" id="e-c-email" role="alert"></small>
+                    </div>
+                    <div class="field">
+                        <label for="c-topic">Topic</label>
+                        <select id="c-topic" class="select">
+                            <option>General question</option>
+                            <option>Something was confusing</option>
+                            <option>Bug report</option>
+                            <option>Idea for a feature</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="c-msg">Message</label>
+                        <textarea id="c-msg" rows="5"></textarea>
+                        <small class="hint" id="c-count">0 / 500</small>
+                        <small class="err" id="e-c-msg" role="alert"></small>
+                    </div>
+                    <button class="btn primary full" type="submit">Send message</button>
+                </form>
+                <div id="sent" hidden>
+                    <h2>Thank you!</h2>
+                    <p class="hint">Your message was saved on this device. This demo has no server, so nothing is sent
+                        over the internet.</p>
+                    <p style="margin-top:14px"><button class="btn" id="another" type="button">Send another</button></p>
+                </div>
+            </section>
+
+            <aside>
+                <h2>Find me online</h2>
+                <ul class="links">
+                    <!-- TODO: put your real links in the three lines below -->
+                    <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="mailto:">Email</a></li>
+                </ul>
+
+                <h2 style="margin-top:28px">FAQ</h2>
+                <details class="faq">
+                    <summary>Is my data saved?</summary>
+                    <p>Yes, but only in your own browser. Clearing site data removes it.</p>
+                </details>
+                <details class="faq">
+                    <summary>Are the leaderboards real?</summary>
+                    <p>Your scores are real. The other players are sample entries for the demo.</p>
+                </details>
+                <details class="faq">
+                    <summary>Can I play on my phone?</summary>
+                    <p>Yes. Neon Serpent supports swiping, Meteor Dodge follows your finger, and Memory Flip uses taps.
+                    </p>
+                </details>
+                <details class="faq">
+                    <summary>How do I earn XP?</summary>
+                    <p>Play a game, wishlist a launch, finish a marketing lesson, save a Studio drawing, or send
+                        feedback. Each action pays once.</p>
+                </details>
+            </aside>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+    <script src="contact.js"></script>
+</body>
+
+</html>

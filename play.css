@@ -1,0 +1,159 @@
+.arcade {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 14px 24px 40px;
+    text-align: center;
+}
+
+.arcade h1 {
+    margin: 2px 0 12px;
+    font-size: 1.6rem;
+}
+
+.back {
+    color: var(--muted);
+    display: inline-block;
+}
+
+.back:hover {
+    color: var(--accent2);
+}
+
+.tabs {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.tabs button {
+    padding: 8px 18px;
+    border-radius: 999px;
+    border: 2px solid var(--accent);
+    background: transparent;
+    color: var(--text);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.tabs button:hover {
+    background: #1f2647;
+}
+
+.tabs button.active {
+    background: var(--accent);
+}
+
+.hud {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.hud div {
+    background: var(--surface);
+    border-radius: 12px;
+    padding: 4px 22px;
+    min-width: 120px;
+}
+
+.hud span {
+    display: block;
+    font-size: .75rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.hud b {
+    font-size: 1.3rem;
+    color: var(--accent2);
+    font-variant-numeric: tabular-nums;
+}
+
+.stage-wrap {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+}
+
+.stage {
+    display: flex;
+    justify-content: center;
+}
+
+.game-canvas {
+    /* width never exceeds the screen height, so the whole game stays visible */
+    width: min(100%, calc(max(300px, 100vh - 340px) * var(--ar, 1)));
+    height: auto;
+    border-radius: 14px;
+    touch-action: none;
+    border: 1px solid rgba(255, 255, 255, .12);
+    box-shadow: 0 0 40px rgba(124, 92, 255, .25);
+}
+
+.over {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: rgba(8, 10, 22, .82);
+    backdrop-filter: blur(3px);
+}
+
+.over[hidden] {
+    display: none;
+}
+
+.over p {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.over b {
+    color: var(--accent2);
+}
+
+.help {
+    color: var(--muted);
+    margin-top: 18px;
+}
+
+/* Memory game */
+.memory {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    width: min(440px, 100%);
+}
+
+.memory button {
+    aspect-ratio: 1;
+    font-size: 2rem;
+    border-radius: 14px;
+    cursor: pointer;
+    background: var(--surface);
+    border: 2px solid var(--accent);
+    color: var(--text);
+    transition: transform .2s, background .2s;
+}
+
+.memory button:hover {
+    transform: translateY(-3px);
+}
+
+.memory button.flipped {
+    background: var(--accent);
+}
+
+.memory button.matched {
+    background: rgba(0, 229, 195, .2);
+    border-color: var(--accent2);
+    cursor: default;
+}
